@@ -168,6 +168,7 @@ domain:admpv.com
 domain:admpv.net
 domain:adobeacp.com
 domain:adosmo.com
+domain:adqiyu.com
 domain:adscs.com
 domain:adsmart.cc
 domain:advance.ai
