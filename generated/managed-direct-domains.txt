@@ -377,6 +377,7 @@ domain:canhui.xyz
 domain:caobenshijia.com
 domain:caomeiyhu.com
 domain:captainbi.com
+domain:captive.apple.com
 domain:car-vacation.com
 domain:cardinfolink.net
 domain:careforbaby.com
@@ -2289,7 +2290,10 @@ domain:zztfly.com
 domain:zzxy.online
 domain:zzzmap.com
 full:app.moegirl.org.cn
+full:configuration.ls.apple.com
 full:drivers.amd.com
+full:musicstatus.itunes.apple.com
+full:mzstorekit.itunes.apple.com
 full:radio.itunes.apple.com
 full:sh-pod1-smp-device.apple.com
 full:sh-pod3-smp-device.apple.com
