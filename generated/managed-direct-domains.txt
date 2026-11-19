@@ -1177,6 +1177,7 @@ domain:leadweigh.com
 domain:lehuhuade.com
 domain:leigodtech.com
 domain:lemonwang.com
+domain:lenovofuturecenter.com
 domain:letaohuo.com
 domain:lewl88.com
 domain:leyun.cm
@@ -1483,6 +1484,7 @@ domain:qlgfdns.com
 domain:qlyfhdns.com
 domain:qmpx.net
 domain:qoder.sh
+domain:qpmcn.com
 domain:qqmaoyi.com
 domain:qqx.me
 domain:qrytsa.com
@@ -1807,6 +1809,7 @@ domain:tpwallet.fun
 domain:tradeflow.chat
 domain:transub.cc
 domain:tre528.com
+domain:trpcdn.com
 domain:trustca.net
 domain:tsbear.com
 domain:tsgaosu.com
@@ -2232,6 +2235,7 @@ domain:zglyun.com
 domain:zhaiad.com
 domain:zhangdkl.asia
 domain:zhanghaolei.com
+domain:zhaoliangjipc.com
 domain:zhen-u.com
 domain:zhennongwang.com
 domain:zhewx.com
