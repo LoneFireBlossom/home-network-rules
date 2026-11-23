@@ -618,6 +618,7 @@ domain:eaw4.com
 domain:ebangkj.com
 domain:ebcjmc.com
 domain:echartnow.com
+domain:echooai.com
 domain:ectaiping.com
 domain:edgezeta.com
 domain:edongwang.com
@@ -651,6 +652,7 @@ domain:favonis.cloud
 domain:favonis.com
 domain:favonis.space
 domain:fazhi12368.com
+domain:fazhipro.com
 domain:fb71ef91e1014.beer
 domain:fdywxg.com
 domain:feelfish.com
@@ -1545,6 +1547,7 @@ domain:rwwsje.com
 domain:rzhuce.com
 domain:rzzdj.com
 domain:s1ths95f1r.cc
+domain:saasfz.com
 domain:saaslb.com
 domain:safetytaxfree.com
 domain:sailin123.com
