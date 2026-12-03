@@ -134,6 +134,7 @@ domain:923578.xyz
 domain:929fk.com
 domain:92kun.com
 domain:9417ym.com
+domain:95ykf.com
 domain:9670.net
 domain:969mak.com
 domain:96xz.com
@@ -420,6 +421,7 @@ domain:chaoyun168.com
 domain:chatdoing.com
 domain:chatopera.com
 domain:chatppt.com
+domain:chatterflycdn.com
 domain:cheng-song.com
 domain:chengmei-trout.com
 domain:chengpan.com
@@ -429,6 +431,7 @@ domain:china-amass.com
 domain:chinacaring.com
 domain:chinafarmernet.com
 domain:chinagerson.com
+domain:chinahpsy.com
 domain:chinaims.org
 domain:chiplot.online
 domain:chocolateswap.com
@@ -1267,6 +1270,7 @@ domain:meijian.com
 domain:meijiezongguan.com
 domain:meitianbaodan.com
 domain:meiyingpu.com
+domain:meizgd.com
 domain:menghailaw.com
 domain:meoo.host
 domain:meoo.xyz
@@ -1460,6 +1464,8 @@ domain:qiantangcredit.com
 domain:qianwenai.com
 domain:qiaoxh.com
 domain:qiding.xin
+domain:qifu.com
+domain:qifu.tech
 domain:qilongnianzsq.com
 domain:qiming-qiming.com
 domain:qimyu.com
@@ -1677,6 +1683,7 @@ domain:stdhwater.com
 domain:sthyzt.com
 domain:streammetal.com
 domain:stztz.com
+domain:stzy.com
 domain:sublifeapp.com
 domain:sufe.me
 domain:suifengy.com
@@ -1870,6 +1877,7 @@ domain:v3x9.com
 domain:vasen.com
 domain:vazton.com
 domain:vfxfu.com
+domain:vidda.tv
 domain:vip-cdn.com
 domain:vip166.com
 domain:vip88-ssss-tttt-yyyy-sssss-ddddd-vip999.com
