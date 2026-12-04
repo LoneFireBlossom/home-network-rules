@@ -717,6 +717,7 @@ domain:gd-reuse.com
 domain:gd-zan.com
 domain:gdgxw.com
 domain:gdhuazhuang.net
+domain:gdpass.com
 domain:gdpcdz.com
 domain:gdsbuild.com
 domain:gdsicsemi.com
@@ -776,6 +777,7 @@ domain:gzfeice.net
 domain:gzhwjdz.com
 domain:gzjkoa.com
 domain:gzlrck.com
+domain:gzmtr.cc
 domain:gzquans.com
 domain:gzshisan.com
 domain:gzvti.com
@@ -1609,6 +1611,7 @@ domain:shengtiangames.com
 domain:shenwenai.com
 domain:shenyangbus.com
 domain:shenzhendongwei.com
+domain:shenzhenmc.com
 domain:shenzhong.net
 domain:shhezhenzszy.com
 domain:shhljsj.com
@@ -2187,6 +2190,7 @@ domain:youxun-im.com
 domain:youyuwei.com
 domain:youzhi.com
 domain:yoyojlb.com
+domain:yoyoticket.com
 domain:yqt365.com
 domain:yr4c3jo8ry.com
 domain:ysdaima.com
