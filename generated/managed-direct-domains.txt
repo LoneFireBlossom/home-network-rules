@@ -24,6 +24,7 @@ domain:12zayb.com
 domain:13524.net
 domain:137542.club
 domain:154800.com
+domain:15tqj.com
 domain:163you.net
 domain:168.com
 domain:168ztm.com
@@ -189,6 +190,7 @@ domain:ai-indeed.com
 domain:ai6s.net
 domain:aibangnihuan.com
 domain:aibilun.com
+domain:aibsd.com
 domain:aidunwaf.com
 domain:aidxjqr.com
 domain:aifortmix.com
@@ -790,6 +792,7 @@ domain:haijet.jp
 domain:haijingshe.com
 domain:haimaiedu.net
 domain:haiouchat.com
+domain:haita.tv
 domain:haling.com
 domain:haman.club
 domain:handfree.work
@@ -831,6 +834,7 @@ domain:hebeiguoxu.com
 domain:hebeimxsk.com
 domain:helib.net
 domain:hello-algo.com
+domain:hellogroup.com
 domain:hengan.com
 domain:hengluelaw.com
 domain:hengxunguoji.com
@@ -954,6 +958,7 @@ domain:hz3yy.com
 domain:hzdypeony.com
 domain:hzfanews.com
 domain:hzhwgd.com
+domain:hzmetro.net
 domain:hzpfb.com
 domain:hzssjp.com
 domain:hzttwl.com
@@ -1103,6 +1108,7 @@ domain:jwzshop.com
 domain:jxddny.com
 domain:jxfcrx.com
 domain:jxhuanyun.com
+domain:jxinplay.com
 domain:jxqx.net
 domain:jxyawh.com
 domain:jy-heju.com
@@ -1300,6 +1306,7 @@ domain:mitai-link.com
 domain:mitelingas.com
 domain:mljjs01.com
 domain:mobcb.com
+domain:mocdn.net
 domain:moctory.com
 domain:modaiyun.com
 domain:model111.xin
@@ -1369,6 +1376,7 @@ domain:nongyeplus.com
 domain:norglo.com
 domain:nosetime.com
 domain:nsns.in
+domain:nsxdns.net
 domain:ntlnrtx.com
 domain:nulviw.com
 domain:nvwalive.com
@@ -1546,6 +1554,7 @@ domain:roaderp.com
 domain:roiplusad.com
 domain:ronsen.com
 domain:roseshop.asia
+domain:roudns.com
 domain:rsmods.cc
 domain:rsmods.me
 domain:rsmods.net
@@ -2065,6 +2074,7 @@ domain:xiuxitong.com
 domain:xjsdd.com
 domain:xmaosms.com
 domain:xmfxgjzx.com
+domain:xmgdjt.net
 domain:xmlib.net
 domain:xmmila.com
 domain:xmtcm.com
@@ -2072,6 +2082,7 @@ domain:xmwenzhong.com
 domain:xn--1ctq99a.vip
 domain:xn--65qy41j.com
 domain:xn--7brq64a.vip
+domain:xn--ces58mzziik1c.com
 domain:xn--estr6ge7tok1a.com
 domain:xn--hst408k.com
 domain:xn--id-ov2cb7n32b01yl6auun2bpzk4p2dgip.com
