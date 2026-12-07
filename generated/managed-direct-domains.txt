@@ -1096,6 +1096,7 @@ domain:jsjzskjc.com
 domain:jspvz.com
 domain:jsyongqiang.com
 domain:jsyqzx.com
+domain:jszxpm.com
 domain:jtp123.com
 domain:juantui.com
 domain:jufu.vip
@@ -1335,6 +1336,7 @@ domain:myfenghua.com
 domain:mykunguan.net
 domain:mywuwu.com
 domain:nabel.cc
+domain:nagi.fun
 domain:nainiu18.online
 domain:nainiu23.site
 domain:nainiu28.online
@@ -1593,6 +1595,7 @@ domain:sdhengqi.com
 domain:sdjunpengls.com
 domain:sdkairun.com
 domain:sdticai.com
+domain:sdtsdt.net
 domain:sdzs001.com
 domain:seacon.com
 domain:securityhg.com
@@ -1642,6 +1645,7 @@ domain:shuxie.com
 domain:shws.com
 domain:sinopharm-yz.com
 domain:sinothaizone.com
+domain:sioeye.com
 domain:siphotel.com
 domain:siriser.com
 domain:sisiim.com
@@ -2008,6 +2012,7 @@ domain:xesim.net
 domain:xfmgs.com
 domain:xfxww.com
 domain:xghbdsq.com
+domain:xhair.pro
 domain:xhlylx.com
 domain:xhs.cn
 domain:xhscdn.cn
@@ -2310,6 +2315,7 @@ domain:zyqcyl.com
 domain:zyyct.com
 domain:zzbxd.com
 domain:zzimti.com
+domain:zzlcjj.xyz
 domain:zzlinggong.com
 domain:zzomd.com
 domain:zzqrgs3148.vip
