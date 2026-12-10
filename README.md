@@ -1,7 +1,7 @@
 # home-network-rules
 
 一套家庭网络「始终直连」域名规则的生成器：把可信上游（Loyalsoldier通用直连规则、
-MetaCubeX geosite的小红书／RedNote与抖音）与本地增删规则合并，编译成两份产物：
+MetaCubeX geosite的小红书／RedNote与抖音）与本地维护规则（含`local_only`例外直连组）合并，编译成以下产物：
 
 - `generated/managed-direct-domains.txt`——mosdns `domain_set` 消费的域名表，每行
   `domain:<域名>`。

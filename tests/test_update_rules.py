@@ -114,6 +114,46 @@ class RuleCompilerTests(unittest.TestCase):
             with self.assertRaises(update_rules.RuleError):
                 update_rules.compile_rules(manifest, root, fixture)
 
+    def test_local_only_service_compiles_without_upstream_url(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "state").mkdir()
+            baseline = {"domain:base%d.example" % i for i in range(100000)}
+            update_rules.atomic_write(root / "state" / "baseline-direct-domains.txt", update_rules.render_entries(baseline), 0o600)
+            fixture = root / "fixture"
+            fixture.mkdir()
+            (fixture / "general.txt").write_text("payload:\n" + "\n".join("  - '+.base%d.example'" % i for i in range(100000)))
+            manifest = {
+                "general_direct": {
+                    "id": "general",
+                    "urls": [],
+                    "min_count": 100000,
+                    "max_count": 130000,
+                    "max_new_per_run": 10,
+                    "exclude": [],
+                },
+                "services": {
+                    "local_exceptions": {
+                        "display_name": "Local Exceptions",
+                        "source_note": "local only",
+                        "local_only": True,
+                        "canary": "sub.realip.example",
+                        "include": ["realip.example", "dropme.example"],
+                        "exclude": ["dropme.example"],
+                    }
+                },
+                "canaries": {"proxy": ["chatgpt.com"]},
+            }
+            compiled = update_rules.compile_rules(manifest, root, fixture)
+            self.assertEqual(compiled["services"]["local_exceptions"], {"domain:realip.example"})
+            self.assertIn("domain:realip.example", compiled["managed"])
+            self.assertIn("direct sub.realip.example", compiled["canaries_bytes"].decode())
+            self.assertIn("DOMAIN-SUFFIX,realip.example", compiled["surge_ruleset_bytes"].decode())
+
+            manifest["services"]["local_exceptions"]["include"] = []
+            with self.assertRaises(update_rules.RuleError):
+                update_rules.compile_rules(manifest, root, fixture)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -108,3 +108,12 @@ DOMAIN-SUFFIX,ulpay.com
 DOMAIN-SUFFIX,ultracachenode.com
 DOMAIN-SUFFIX,woaihuoshan.com
 DOMAIN-SUFFIX,wohst8.com
+
+# ===== Surge always-real-ip 同步直连 =====
+# 本地维护：同步网关 Surge 内置模块 always-real-ip 例外域名，避免前置 DNS 送入 fake-IP 分支后返回真实 IP 触发 fail-closed SERVFAIL
+DOMAIN-SUFFIX,dns.msftncsi.com
+DOMAIN-SUFFIX,lancache.steamcontent.com
+DOMAIN-SUFFIX,srv.nintendo.net
+DOMAIN-SUFFIX,stun.playstation.net
+DOMAIN-SUFFIX,xbox.ipv6.microsoft.com
+DOMAIN-SUFFIX,xboxlive.com

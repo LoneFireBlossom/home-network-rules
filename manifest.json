@@ -61,6 +61,21 @@
       "canary": "www.douyin.com",
       "include": [],
       "exclude": []
+    },
+    "surge_always_real_ip": {
+      "display_name": "Surge always-real-ip 同步直连",
+      "source_note": "本地维护：同步网关 Surge 内置模块 always-real-ip 例外域名，避免前置 DNS 送入 fake-IP 分支后返回真实 IP 触发 fail-closed SERVFAIL",
+      "local_only": true,
+      "canary": "api.hac.lp1.ctest.srv.nintendo.net",
+      "include": [
+        "srv.nintendo.net",
+        "stun.playstation.net",
+        "xboxlive.com",
+        "xbox.ipv6.microsoft.com",
+        "dns.msftncsi.com",
+        "lancache.steamcontent.com"
+      ],
+      "exclude": []
     }
   },
   "forced_proxy": {

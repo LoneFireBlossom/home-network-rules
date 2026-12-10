@@ -637,6 +637,7 @@ domain:dly-cn.com
 domain:dm84.tv
 domain:dnbiz.com
 domain:dns.lat
+domain:dns.msftncsi.com
 domain:dnscourse.xyz
 domain:dnsjp.cc
 domain:dnsjxla.com
@@ -1300,6 +1301,7 @@ domain:kyxinli.com
 domain:kyzhsw.com
 domain:kyzhtest.com
 domain:kyzhwater.com
+domain:lancache.steamcontent.com
 domain:lanyikeji.asia
 domain:laofengxiang.com
 domain:laohuwang.net
@@ -1878,6 +1880,7 @@ domain:springwater520.com
 domain:spst1.com
 domain:spst2.com
 domain:sqydao.com
+domain:srv.nintendo.net
 domain:sscct.com
 domain:ssgcjy.com
 domain:ssmy.cc
@@ -1889,6 +1892,7 @@ domain:staticmeow.com
 domain:stdhwater.com
 domain:sthyzt.com
 domain:streammetal.com
+domain:stun.playstation.net
 domain:stztz.com
 domain:stzy.com
 domain:sublifeapp.com
@@ -2238,6 +2242,8 @@ domain:xaryen.com
 domain:xay.zone
 domain:xaykxx.com
 domain:xazfq.com
+domain:xbox.ipv6.microsoft.com
+domain:xboxlive.com
 domain:xbyzqb.com
 domain:xcvpn.app
 domain:xcvpn.com

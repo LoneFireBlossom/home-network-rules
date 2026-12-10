@@ -297,11 +297,15 @@ def compile_rules(manifest, root, source_dir=None):
     services = {}
     service_changes = {}
     for service_id, service in manifest["services"].items():
-        text, used_url = fetch_source(service_id, service, source_dir)
-        upstream_domains = parse_clash_payload(text, service_id)
-        validate_count(service_id, upstream_domains, service, previous_counts)
-        source_counts[service_id] = len(upstream_domains)
-        source_urls[service_id] = used_url
+        if service.get("local_only"):
+            upstream_domains = set()
+            source_urls[service_id] = "local_only"
+        else:
+            text, used_url = fetch_source(service_id, service, source_dir)
+            upstream_domains = parse_clash_payload(text, service_id)
+            validate_count(service_id, upstream_domains, service, previous_counts)
+            source_counts[service_id] = len(upstream_domains)
+            source_urls[service_id] = used_url
         include = {"domain:%s" % normalize_domain(item) for item in service.get("include", [])}
         exclude = {normalize_domain(item) for item in service.get("exclude", [])}
         entries = without_forced(without_domains(upstream_domains | include, exclude), prune)
