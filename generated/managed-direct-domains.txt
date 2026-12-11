@@ -625,6 +625,7 @@ domain:dingtalk.tech
 domain:dingyunwl.com
 domain:diqcdbc.com
 domain:dircleaner.com
+domain:dishang.com
 domain:distinctech.com
 domain:dittocdn.com
 domain:diybuy.net
@@ -1301,6 +1302,7 @@ domain:kyxinli.com
 domain:kyzhsw.com
 domain:kyzhtest.com
 domain:kyzhwater.com
+domain:lakecn.com
 domain:lancache.steamcontent.com
 domain:lanyikeji.asia
 domain:laofengxiang.com
