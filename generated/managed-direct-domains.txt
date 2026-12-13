@@ -2517,6 +2517,7 @@ domain:yytsks.com
 domain:yyxdmn.com
 domain:yz-shield.com
 domain:yzfcw.com
+domain:z8api.com
 domain:zanpc.com
 domain:zaohaowu.net
 domain:zbteach.com
